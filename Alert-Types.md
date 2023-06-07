@@ -1,16 +1,16 @@
 # Overview
 Alerts are events that Watchdog "watches" for. These are the conditions that fire a notification. These come in several types, described below
 
-## Game Message
+### Game Message
 
-## Stat Changed
+### Stat Changed
 
-## XP Drop
+### XP Drop
 
-## Sound Fired
+### Sound Fired
 
-## Spawned Object
+### Spawned Object
 
-## Inventory
+### Inventory
 
-## Notification Fired
+### Notification Fired
